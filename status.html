@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статус — Falcon Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="neon">🦅 FALCON TEAM</span>
+                <span class="cursor"></span>
+            </div>
+            <div class="tagline">OSINT Response Group — мы видим больше</div>
+        </header>
+
+        <nav>
+            <a href="index.html">ГЛАВНАЯ</a>
+            <a href="about.html">О НАС</a>
+            <a href="software.html">СОФТ</a>
+            <a href="tools.html">ИНСТРУМЕНТЫ</a>
+            <a href="status.html" class="active">СТАТУС</a>
+            <a href="contact.html">КОНТАКТЫ</a>
+        </nav>
+
+        <section>
+            <h2>📊 СТАТУС СЕРВИСОВ</h2>
+            <div class="status-detail" id="status-list">
+                <!-- Загружается через JS -->
+                <div class="loading">Загрузка статуса...</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📈 ИСТОРИЯ ИНЦИДЕНТОВ</h2>
+            <div class="incidents">
+                <div class="incident">
+                    <span class="incident-date">19.04.2025</span>
+                    <span class="incident-status resolved">✅ РЕШЕНО</span>
+                    <span class="incident-desc">DDoS-атака на зеркало сайта. Отражена за 15 минут.</span>
+                </div>
+                <div class="incident">
+                    <span class="incident-date">15.04.2025</span>
+                    <span class="incident-status resolved">✅ РЕШЕНО</span>
+                    <span class="incident-desc">Сбой API EPIEOS. Переключены на резервные источники.</span>
+                </div>
+                <div class="incident">
+                    <span class="incident-date">10.04.2025</span>
+                    <span class="incident-status monitoring">🟡 МОНИТОРИНГ</span>
+                    <span class="incident-desc">Задержки при проверке номеров через Truecaller.</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Falcon Team — OSINT Response Group</p>
+            <p class="footer-quote">«Мы не враги, мы не друзья, мы команда которая несёт лишь правду и свет»</p>
+            <p class="footer-disclaimer">ВЗЯТО С ОТКРЫТЫХ ИСТОЧНИКОВ. НИЧЕГО НЕ НАРУШАЕТ ЗАКОН.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

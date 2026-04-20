@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Софт — Falcon Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="neon">🦅 FALCON TEAM</span>
+                <span class="cursor"></span>
+            </div>
+            <div class="tagline">OSINT Response Group — мы видим больше</div>
+        </header>
+
+        <nav>
+            <a href="index.html">ГЛАВНАЯ</a>
+            <a href="about.html">О НАС</a>
+            <a href="software.html" class="active">СОФТ</a>
+            <a href="tools.html">ИНСТРУМЕНТЫ</a>
+            <a href="status.html">СТАТУС</a>
+            <a href="contact.html">КОНТАКТЫ</a>
+        </nav>
+
+        <section>
+            <h2>💻 НАШИ ПРОДУКТЫ</h2>
+            <div class="software-detail" id="pc">
+                <div class="software-header">
+                    <span class="software-badge">🔥 ПОПУЛЯРНЫЙ</span>
+                    <h3>🦅 Falcon Team PC</h3>
+                </div>
+                <div class="software-content">
+                    <p><strong>OSINT-терминал для профессионального поиска информации.</strong></p>
+                    <ul>
+                        <li>✅ Поиск email — проверка утечек (HIBP)</li>
+                        <li>✅ Поиск телефона — оператор, регион, соцсети, базы мошенников (40+ источников)</li>
+                        <li>✅ Поиск IP — геолокация, ISP, открытые порты</li>
+                        <li>✅ Поиск username — VK, Telegram, GitHub, Instagram, Twitter, Reddit, YouTube, OK</li>
+                        <li>✅ WHOIS домена</li>
+                        <li>✅ Кеш и отчёты в JSON/SQLite</li>
+                    </ul>
+                    <div class="download-buttons">
+                        <a href="#" class="btn btn-primary">⬇️ СКАЧАТЬ (Windows)</a>
+                        <a href="#" class="btn btn-secondary">⬇️ СКАЧАТЬ (Linux)</a>
+                        <a href="#" class="btn btn-outline">🐙 GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="software-detail" id="mobile">
+                <h3>📱 Falcon Team Mobile</h3>
+                <div class="software-content">
+                    <p><strong>Офлайн-версия для Android (Pydroid3 / Termux). Работает без интернета.</strong></p>
+                    <ul>
+                        <li>✅ Задачи и отчёты (локальная SQLite БД)</li>
+                        <li>✅ Аварийный маяк (координаты + сообщение)</li>
+                        <li>✅ Экспорт/импорт данных через JSON</li>
+                        <li>✅ Полная анонимность (нет телеметрии)</li>
+                    </ul>
+                    <div class="download-buttons">
+                        <a href="#" class="btn btn-primary">📥 СКАЧАТЬ (.py)</a>
+                        <a href="#" class="btn btn-outline">📖 Инструкция</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="software-detail" id="assistant">
+                <h3>🤖 Falcon Assistant (Джарвис)</h3>
+                <div class="software-content">
+                    <p><strong>Голосовой помощник для управления ПК.</strong></p>
+                    <ul>
+                        <li>✅ Голосовое и текстовое управление</li>
+                        <li>✅ Управление питанием (выключение, перезагрузка, спящий режим)</li>
+                        <li>✅ Мониторинг системы (CPU, RAM, процессы)</li>
+                        <li>✅ Открытие приложений, файлов, сайтов</li>
+                        <li>✅ Обнаружение угроз и самоуничтожение данных</li>
+                    </ul>
+                    <div class="download-buttons">
+                        <a href="#" class="btn btn-primary">⬇️ СКАЧАТЬ</a>
+                        <a href="#" class="btn btn-outline">🐙 GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📋 СИСТЕМНЫЕ ТРЕБОВАНИЯ</h2>
+            <div class="requirements">
+                <div class="req-item">
+                    <span class="req-label">ОС:</span>
+                    <span>Windows 10/11, Linux (Ubuntu/Debian), Android (Termux/Pydroid3)</span>
+                </div>
+                <div class="req-item">
+                    <span class="req-label">Python:</span>
+                    <span>3.7+</span>
+                </div>
+                <div class="req-item">
+                    <span class="req-label">Зависимости:</span>
+                    <span>requests, whois, phonenumbers, psutil, pyttsx3 (опционально)</span>
+                </div>
+                <div class="req-item">
+                    <span class="req-label">Установка:</span>
+                    <span>pip install -r requirements.txt</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Falcon Team — OSINT Response Group</p>
+            <p class="footer-quote">«Мы не враги, мы не друзья, мы команда которая несёт лишь правду и свет»</p>
+            <p class="footer-disclaimer">ВЗЯТО С ОТКРЫТЫХ ИСТОЧНИКОВ. НИЧЕГО НЕ НАРУШАЕТ ЗАКОН.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

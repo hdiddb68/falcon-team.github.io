@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструменты — Falcon Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦅</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="neon">🦅 FALCON TEAM</span>
+                <span class="cursor"></span>
+            </div>
+            <div class="tagline">OSINT Response Group — мы видим больше</div>
+        </header>
+
+        <nav>
+            <a href="index.html">ГЛАВНАЯ</a>
+            <a href="about.html">О НАС</a>
+            <a href="software.html">СОФТ</a>
+            <a href="tools.html" class="active">ИНСТРУМЕНТЫ</a>
+            <a href="status.html">СТАТУС</a>
+            <a href="contact.html">КОНТАКТЫ</a>
+        </nav>
+
+        <section>
+            <h2>🛠️ OSINT ИНСТРУМЕНТЫ</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">🔍</div>
+                    <div class="tool-name">Maigret</div>
+                    <div class="tool-desc">Поиск по username на 3000+ сайтах</div>
+                    <div class="tool-links">
+                        <a href="https://github.com/soxoj/maigret" target="_blank">GitHub</a>
+                        <a href="#" class="install-cmd">pip install maigret</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🔍</div>
+                    <div class="tool-name">Sherlock</div>
+                    <div class="tool-desc">Поиск по username на 300+ сайтах</div>
+                    <div class="tool-links">
+                        <a href="https://github.com/sherlock-project/sherlock" target="_blank">GitHub</a>
+                        <a href="#" class="install-cmd">pip install sherlock</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📞</div>
+                    <div class="tool-name">PhoneInfoga</div>
+                    <div class="tool-desc">Анализ номера телефона</div>
+                    <div class="tool-links">
+                        <a href="https://github.com/sundowndev/phoneinfoga" target="_blank">GitHub</a>
+                        <a href="#" class="install-cmd">docker pull sundowndev/phoneinfoga</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📧</div>
+                    <div class="tool-name">theHarvester</div>
+                    <div class="tool-desc">Сбор email и доменов</div>
+                    <div class="tool-links">
+                        <a href="https://github.com/laramies/theHarvester" target="_blank">GitHub</a>
+                        <a href="#" class="install-cmd">pip install theHarvester</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">🔐</div>
+                    <div class="tool-name">HIBP</div>
+                    <div class="tool-desc">Проверка утечек паролей</div>
+                    <div class="tool-links">
+                        <a href="https://haveibeenpwned.com" target="_blank">Сайт</a>
+                        <a href="#" class="install-cmd">API бесплатно</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">📞</div>
+                    <div class="tool-name">Nomer.io</div>
+                    <div class="tool-desc">База мошенников и отзывов</div>
+                    <div class="tool-links">
+                        <a href="https://nomer.io" target="_blank">Сайт</a>
+                        <a href="#" class="install-cmd">Бесплатно</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🤖 TELEGRAM-БОТЫ</h2>
+            <div class="bots-grid">
+                <div class="bot-card">
+                    <div class="bot-name">Sherlock</div>
+                    <div class="bot-desc">Тысячи баз, поиск по номеру</div>
+                    <code>@sherlock_bot</code>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-name">Vektor</div>
+                    <div class="bot-desc">Поиск по телефону и другим данным</div>
+                    <code>@vektor_bot</code>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-name">Himera</div>
+                    <div class="bot-desc">Легальный поиск (законный)</div>
+                    <code>@himera_bot</code>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-name">Funstat</div>
+                    <div class="bot-desc">Поиск по Telegram (/text)</div>
+                    <code>@funstat_bot</code>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-name">LeakOSINT</div>
+                    <div class="bot-desc">Поиск по миру (не для РФ)</div>
+                    <code>@leakosint_bot</code>
+                </div>
+                <div class="bot-card">
+                    <div class="bot-name">egrul_bot</div>
+                    <div class="bot-desc">Проверка ИНН и компаний</div>
+                    <code>@egrul_bot</code>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🌐 ВЕБ-СЕРВИСЫ</h2>
+            <div class="websites-grid">
+                <a href="https://epieos.com" target="_blank" class="website-card">EPIEOS — поиск по телефону/email</a>
+                <a href="https://truecaller.com" target="_blank" class="website-card">Truecaller — метки по номеру</a>
+                <a href="https://getcontact.com" target="_blank" class="website-card">GetContact — метки в телефонных книгах</a>
+                <a href="https://tellows.ru" target="_blank" class="website-card">Tellows — рейтинг номеров</a>
+                <a href="https://nomer.io" target="_blank" class="website-card">Nomer.io — база мошенников</a>
+                <a href="https://ktozvonit.ru" target="_blank" class="website-card">КтоЗвонит — отзывы</a>
+                <a href="https://vk.watch" target="_blank" class="website-card">VK Watch — анализ VK</a>
+                <a href="https://search4faces.com" target="_blank" class="website-card">Search4Faces — поиск по лицу</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Falcon Team — OSINT Response Group</p>
+            <p class="footer-quote">«Мы не враги, мы не друзья, мы команда которая несёт лишь правду и свет»</p>
+            <p class="footer-disclaimer">ВЗЯТО С ОТКРЫТЫХ ИСТОЧНИКОВ. НИЧЕГО НЕ НАРУШАЕТ ЗАКОН.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
